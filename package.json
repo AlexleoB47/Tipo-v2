@@ -1,0 +1,13 @@
+{
+  "name": "tipo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tipo POS - tests and local emulator (not needed in production)",
+  "type": "module",
+  "scripts": {
+    "test:sql": "node --test test/sql.test.mjs",
+    "test:ui": "node --test test/e2e.test.mjs",
+    "dev": "node test/server.mjs 8787"
+  },
+  "devDependencies": { "@electric-sql/pglite": "^0.6.1", "playwright": "^1.50.0", "pdf-lib": "^1.17.1" }
+}
